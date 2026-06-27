@@ -18,7 +18,7 @@ function BatikCorner({ position, cardId }: { position: string; cardId: string })
         "bottom-1.5 right-1.5 scale-[-1]"
       }`}
     >
-      <g stroke="#B59A6A" strokeWidth="0.8" fill="none">
+      <g stroke="#5A7A5A" strokeWidth="0.8" fill="none">
         <path d="M2,2 L12,2 L12,5 L5,5 L5,12 L2,12 Z" />
         <path d="M7,7 Q9,5 11,7 Q9,9 7,7Z" strokeWidth="0.6" />
       </g>
@@ -32,25 +32,25 @@ export default function AcaraCard({ event }: AcaraCardProps) {
   return (
     <article
       data-testid={`acara-card-${id}`}
-      className="relative border border-[#B59A6A]/25 bg-[#FEFEFC] p-6 rounded-sm"
+      className="relative border border-[#5A7A5A]/25 bg-[#FAF6EF] p-6 rounded-sm"
     >
       <BatikCorner position="tl" cardId={id} />
       <BatikCorner position="tr" cardId={id} />
       <BatikCorner position="bl" cardId={id} />
       <BatikCorner position="br" cardId={id} />
 
-      <span className="block font-sans text-[10px] uppercase tracking-[0.22em] text-[#B59A6A] mb-3">
+      <span className="block font-sans text-[10px] uppercase tracking-[0.22em] text-[#5A7A5A] mb-3">
         {label}
       </span>
 
-      <h3 className="font-serif text-xl font-normal text-[#2C2C2A] mb-4">
+      <h3 className="font-serif text-xl font-normal text-[#5A7A5A] mb-4">
         {type}
       </h3>
 
-      <dl className="font-sans text-sm leading-loose text-[#5A5855] space-y-1">
+      <dl className="font-sans text-sm leading-loose text-[#5A7A5A]/70 space-y-1">
         <div>
           <dt className="sr-only">Tanggal</dt>
-          <dd className="font-medium text-[#2C2C2A] text-[13px]">{date}</dd>
+          <dd className="font-medium text-[#5A7A5A] text-[13px]">{date}</dd>
         </div>
         <div>
           <dt className="sr-only">Waktu</dt>

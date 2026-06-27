@@ -12,9 +12,9 @@ function SekarJagadOrnament() {
       aria-hidden="true"
       viewBox="0 0 200 200"
       xmlns="http://www.w3.org/2000/svg"
-      className="pointer-events-none absolute -right-10 -top-10 h-48 w-48 opacity-[0.06]"
+      className="pointer-events-none absolute -right-10 -top-10 h-48 w-48 opacity-[0.08]"
     >
-      <g stroke="#5A7A5A" strokeWidth="1.5" fill="none">
+      <g stroke="#FAF6EF" strokeWidth="1.5" fill="none">
         <path d="M20,100 Q100,20 180,100 Q100,180 20,100Z" />
         <path d="M40,100 Q100,40 160,100 Q100,160 40,100Z" />
         <path d="M60,100 Q100,60 140,100 Q100,140 60,100Z" />
@@ -30,21 +30,21 @@ export default function DetailAcara({ events }: DetailAcaraProps) {
   return (
     <section
       id="detail-acara"
-      className="relative overflow-hidden bg-[#EDF4ED] px-6 py-20"
+      className="relative overflow-hidden bg-[#5A7A5A] px-6 py-20"
     >
       <SekarJagadOrnament />
 
       {/* Section header */}
       <div className="mb-10">
-        <span className="block font-sans text-[10px] uppercase tracking-[0.24em] text-[#B59A6A]">
+        <span className="block font-sans text-[10px] uppercase tracking-[0.24em] text-[#FAF6EF]/70">
           Tandai Kalender Anda
         </span>
-        <h2 className="mt-2 font-serif text-3xl font-normal text-[#2C2C2A]">
+        <h2 className="mt-2 font-serif text-3xl font-normal text-[#FAF6EF]">
           Detail Acara
         </h2>
         <div
           data-testid="section-divider"
-          className="mt-4 h-px w-10 bg-[#B59A6A]"
+          className="mt-4 h-px w-10 bg-[#FAF6EF]/40"
         />
       </div>
 

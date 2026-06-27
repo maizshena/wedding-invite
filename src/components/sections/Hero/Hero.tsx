@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { WeddingData } from "@/types/wedding";
 import BatikFrame from "./BatikFrame";
@@ -12,63 +13,85 @@ export default function HeroSection({ data }: HeroSectionProps) {
   return (
     <section
       id="hero"
-      className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-gradient-to-br from-[#2D3B2D] via-[#1A2A1A] to-[#3B2D1A] px-6 py-24"
+      className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-[#FAF6EF] px-6 py-24"
     >
+      {/* Full-bleed background photo */}
+      <div className="absolute inset-0 z-0">
+        <Image
+          src="/images/couple/hero.jpg"
+          alt={`Foto prewedding ${brideName} dan ${groomName}`}
+          fill
+          className="object-cover object-center"
+          priority
+        />
+        {/* Soft cream overlay so text remains readable */}
+        <div className="absolute inset-0 bg-[#FAF6EF]/50" />
+      </div>
+
       {/* Screen reader heading */}
       <h2 className="sr-only">
         Undangan Pernikahan {brideName} dan {groomName}
       </h2>
 
-      {/* Opening blessing */}
-      <p className="mb-8 text-center font-sans text-[11px] uppercase tracking-[0.22em] text-[#C8DCC8]">
-        Dengan Rahmat Tuhan Yang Maha Esa
-      </p>
+      {/* Content layer */}
+      <div className="relative z-10 flex flex-col items-center">
 
-      {/* Framed couple photo */}
-      <div className="relative mb-8 h-[290px] w-[220px]">
-        <div
-          data-testid="couple-photo"
-          aria-label={`Foto ${brideName} dan ${groomName}`}
-          className="h-full w-full rounded-sm bg-gradient-to-br from-[#4A5A3A] to-[#3A4A2A] flex items-center justify-center"
-        >
-          <span className="font-serif text-sm italic text-white/40 tracking-wider">
-            Foto Couple
+        {/* Opening blessing */}
+        <p className="mb-8 text-center font-sans text-[11px] uppercase tracking-[0.22em] text-[#5A7A5A]">
+          Dengan Rahmat Tuhan Yang Maha Esa
+        </p>
+
+        {/* Framed couple photo — portrait with BatikFrame overlay */}
+        <div className="relative mb-8 h-[290px] w-[220px]">
+          <div
+            data-testid="couple-photo"
+            aria-label={`Foto ${brideName} dan ${groomName}`}
+            className="relative h-full w-full overflow-hidden rounded-sm"
+          >
+            <Image
+              src="/images/couple/hero.jpg"
+              alt={`Foto prewedding ${brideName} dan ${groomName}`}
+              fill
+              className="object-cover object-top"
+              priority
+            />
+          </div>
+          {/* Decorative frame overlaid on top of the photo */}
+          <BatikFrame />
+        </div>
+
+        {/* Couple names */}
+        <div className="mb-4 flex items-center gap-4">
+          <span className="font-serif text-3xl italic text-[#5A7A5A]">
+            {brideName}
+          </span>
+          <span
+            data-testid="couple-separator"
+            className="font-serif text-xl italic text-[#5A7A5A]/60"
+            aria-hidden="true"
+          >
+            &amp;
+          </span>
+          <span className="font-serif text-3xl italic text-[#5A7A5A]">
+            {groomName}
           </span>
         </div>
-        <BatikFrame />
-      </div>
 
-      {/* Couple names */}
-      <div className="mb-4 flex items-center gap-4">
-        <span className="font-serif text-3xl italic text-[#FEFEFC]">
-          {brideName}
-        </span>
-        <span
-          data-testid="couple-separator"
-          className="font-serif text-xl italic text-[#D4BB8A]"
-          aria-hidden="true"
+        {/* Wedding date */}
+        <p className="mb-12 font-sans text-[11px] uppercase tracking-[0.22em] text-[#5A7A5A]/70">
+          {weddingDate}
+        </p>
+
+        {/* Scroll CTA */}
+        <Link
+          href="#kisah-kami"
+          aria-label="Gulir ke bawah"
+          role="button"
+          className="flex h-8 w-8 items-center justify-center rounded-full border border-[#5A7A5A]/40 text-[#5A7A5A] transition-colors hover:border-[#5A7A5A] hover:bg-[#5A7A5A]/10"
         >
-          &amp;
-        </span>
-        <span className="font-serif text-3xl italic text-[#FEFEFC]">
-          {groomName}
-        </span>
+          <span aria-hidden="true">↓</span>
+        </Link>
       </div>
-
-      {/* Wedding date */}
-      <p className="mb-12 font-sans text-[11px] uppercase tracking-[0.22em] text-[#D4BB8A]">
-        {weddingDate}
-      </p>
-
-      {/* Scroll CTA */}
-      <Link
-        href="#kisah-kami"
-        aria-label="Gulir ke bawah"
-        role="button"
-        className="flex h-8 w-8 items-center justify-center rounded-full border border-[#B59A6A]/40 text-[#D4BB8A] transition-colors hover:border-[#B59A6A] hover:bg-[#B59A6A]/10"
-      >
-        <span aria-hidden="true">↓</span>
-      </Link>
     </section>
   );
 }

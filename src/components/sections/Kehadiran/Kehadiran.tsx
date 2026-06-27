@@ -17,7 +17,7 @@ function BgOrnament() {
       xmlns="http://www.w3.org/2000/svg"
       className="pointer-events-none absolute -bottom-16 -left-16 h-64 w-64 opacity-[0.08]"
     >
-      <g stroke="#C8DCC8" strokeWidth="1.5" fill="none">
+      <g stroke="#FAF6EF" strokeWidth="1.5" fill="none">
         <path d="M20,120 Q120,20 220,120 Q120,220 20,120Z" />
         <path d="M50,120 Q120,50 190,120 Q120,190 50,120Z" />
         <path d="M80,120 Q120,80 160,120 Q120,160 80,120Z" />
@@ -35,7 +35,7 @@ function SuccessMessage() {
       data-testid="rsvp-success"
       className="flex flex-col items-center gap-4 py-10 text-center"
     >
-      <div className="flex h-14 w-14 items-center justify-center rounded-full border border-[#8FAF8F]/40 bg-[#EDF4ED]">
+      <div className="flex h-14 w-14 items-center justify-center rounded-full border border-[#5A7A5A]/40 bg-[#FAF6EF]">
         <svg
           aria-hidden="true"
           xmlns="http://www.w3.org/2000/svg"
@@ -51,7 +51,7 @@ function SuccessMessage() {
       <h3 className="font-serif text-xl font-normal text-[#FAF6EF]">
         Terima Kasih
       </h3>
-      <p className="font-sans text-sm leading-relaxed text-[#C8DCC8]">
+      <p className="font-sans text-sm leading-relaxed text-[#FAF6EF]/80">
         Konfirmasi kehadiran Anda telah kami terima.<br />
         Kami tidak sabar untuk merayakan momen ini bersama Anda.
       </p>
@@ -74,7 +74,7 @@ export default function KonfirmasiKehadiran({
 
       {/* Section header */}
       <div className="mb-10">
-        <span className="block font-sans text-[10px] uppercase tracking-[0.24em] text-[#C8DCC8]">
+        <span className="block font-sans text-[10px] uppercase tracking-[0.24em] text-[#FAF6EF]/70">
           {eyebrow}
         </span>
         <h2 className="mt-2 font-serif text-3xl font-normal text-[#FAF6EF]">
@@ -82,12 +82,12 @@ export default function KonfirmasiKehadiran({
         </h2>
         <div
           data-testid="section-divider"
-          className="mt-4 h-px w-10 bg-[#C8DCC8]"
+          className="mt-4 h-px w-10 bg-[#FAF6EF]/40"
         />
       </div>
 
       {/* Form card */}
-      <div className="relative rounded-sm border border-[#B59A6A]/30 bg-[#FAF6EF] p-6 md:p-8">
+      <div className="relative rounded-sm border border-[#FAF6EF]/20 bg-[#FAF6EF] p-6 md:p-8">
         {submitted ? (
           <SuccessMessage />
         ) : (

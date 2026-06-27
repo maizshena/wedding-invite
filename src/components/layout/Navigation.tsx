@@ -14,10 +14,10 @@ const NAV_LINKS = [
 
 export default function Navigation({ coupleInitials }: NavigationProps) {
   return (
-    <nav className="sticky top-0 z-50 w-full border-b border-[#B59A6A]/20 bg-[#FAF6EF]/95 backdrop-blur-sm">
+    <nav className="sticky top-0 z-50 w-full border-b border-[#5A7A5A]/20 bg-[#FAF6EF]/95 backdrop-blur-sm">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-6">
 
-        <h1 className="font-serif text-lg italic tracking-widest text-[#B59A6A]">
+        <h1 className="font-serif text-lg italic tracking-widest text-[#5A7A5A]">
           {coupleInitials}
         </h1>
 
@@ -26,7 +26,7 @@ export default function Navigation({ coupleInitials }: NavigationProps) {
             <li key={href}>
               <Link
                 href={href}
-                className="text-[11px] uppercase tracking-widest text-[#5A5855] transition-colors hover:text-[#5A7A5A]"
+                className="text-[11px] uppercase tracking-widest text-[#5A7A5A]/70 transition-colors hover:text-[#5A7A5A]"
               >
                 {label}
               </Link>

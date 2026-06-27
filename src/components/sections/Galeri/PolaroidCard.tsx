@@ -27,11 +27,10 @@ export default function PolaroidCard({
     <div
       data-testid={`polaroid-${index + 1}`}
       className={`
-        relative flex-shrink-0 w-40 border border-[#B59A6A]/20
-        bg-white p-2.5 pb-8 shadow-sm transition-transform duration-300
+        relative flex-shrink-0 w-40 border border-[#5A7A5A]/20
+        bg-[#FAF6EF] p-2.5 pb-8 shadow-sm transition-transform duration-300
         ${rotation}
         ${isActive ? "scale-105 shadow-md" : "scale-100"}
-        ${isEven ? "bg-[#F5EDD9]" : "bg-white"}
       `}
     >
       {/* Photo */}
@@ -46,7 +45,7 @@ export default function PolaroidCard({
       </div>
 
       {/* Caption */}
-      <p className="mt-3 text-center font-serif text-[11px] italic text-[#8A8580]">
+      <p className="mt-3 text-center font-serif text-[11px] italic text-[#5A7A5A]/60">
         {photo.caption}
       </p>
     </div>

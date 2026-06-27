@@ -32,16 +32,16 @@ export default function RsvpForm({
   }
 
   const inputClass = `
-    w-full rounded-sm border border-[#B59A6A]/30 bg-[#FEFEFC]
-    px-3.5 py-2.5 font-sans text-sm text-[#2C2C2A]
-    placeholder:text-[#8A8580] outline-none
-    focus:border-[#8FAF8F] focus:ring-1 focus:ring-[#8FAF8F]/30
+    w-full rounded-sm border border-[#5A7A5A]/30 bg-[#FAF6EF]
+    px-3.5 py-2.5 font-sans text-sm text-[#5A7A5A]
+    placeholder:text-[#5A7A5A]/40 outline-none
+    focus:border-[#5A7A5A] focus:ring-1 focus:ring-[#5A7A5A]/30
     transition-colors
   `;
 
   const labelClass = `
     block font-sans text-[10px] uppercase tracking-[0.18em]
-    text-[#B59A6A] font-medium mb-1.5
+    text-[#5A7A5A] font-medium mb-1.5
   `;
 
   const errorClass = "mt-1 font-sans text-[11px] text-red-500";
@@ -79,7 +79,7 @@ export default function RsvpForm({
             Status Kehadiran
           </legend>
           <div className="flex flex-col gap-2 sm:flex-row sm:gap-6">
-            <label className="flex cursor-pointer items-center gap-2 font-sans text-sm text-[#5A5855]">
+            <label className="flex cursor-pointer items-center gap-2 font-sans text-sm text-[#5A7A5A]/80">
               <input
                 type="radio"
                 value="hadir"
@@ -89,7 +89,7 @@ export default function RsvpForm({
               />
               Hadir dengan senang hati
             </label>
-            <label className="flex cursor-pointer items-center gap-2 font-sans text-sm text-[#5A5855]">
+            <label className="flex cursor-pointer items-center gap-2 font-sans text-sm text-[#5A7A5A]/80">
               <input
                 type="radio"
                 value="tidak-hadir"

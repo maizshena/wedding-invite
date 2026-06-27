@@ -48,15 +48,15 @@ export default function GaleriFoto({ gallery }: GaleriFotoProps) {
     >
       {/* Section header */}
       <div className="mb-10">
-        <span className="block font-sans text-[10px] uppercase tracking-[0.24em] text-[#B59A6A]">
+        <span className="block font-sans text-[10px] uppercase tracking-[0.24em] text-[#5A7A5A]">
           {eyebrow}
         </span>
-        <h2 className="mt-2 font-serif text-3xl font-normal text-[#2C2C2A]">
+        <h2 className="mt-2 font-serif text-3xl font-normal text-[#5A7A5A]">
           {title}
         </h2>
         <div
           data-testid="section-divider"
-          className="mt-4 h-px w-10 bg-[#B59A6A]"
+          className="mt-4 h-px w-10 bg-[#5A7A5A]"
         />
       </div>
 
@@ -68,7 +68,7 @@ export default function GaleriFoto({ gallery }: GaleriFotoProps) {
       >
         <div
           ref={sliderRef}
-          className="flex gap-4 overflow-x-auto scroll-smooth pb-4 scrollbar-hide snap-x snap-mandatory"
+          className="flex gap-4 justify-center flex-wrap pb-4"
         >
           {photos.map((photo, index) => (
             <div
@@ -91,7 +91,7 @@ export default function GaleriFoto({ gallery }: GaleriFotoProps) {
           onClick={handlePrev}
           disabled={isFirst}
           aria-label="Foto sebelumnya"
-          className="flex h-8 w-8 items-center justify-center rounded-full border border-[#B59A6A]/40 text-[#B59A6A] transition-colors hover:bg-[#F5EDD9] disabled:cursor-not-allowed disabled:opacity-30"
+          className="flex h-8 w-8 items-center justify-center rounded-full border border-[#5A7A5A]/40 text-[#5A7A5A] transition-colors hover:bg-[#5A7A5A]/10 disabled:cursor-not-allowed disabled:opacity-30"
         >
           <svg
             aria-hidden="true"
@@ -109,7 +109,7 @@ export default function GaleriFoto({ gallery }: GaleriFotoProps) {
         {/* Slide counter */}
         <span
           data-testid="slide-counter"
-          className="font-sans text-[11px] tracking-[0.18em] text-[#8A8580]"
+          className="font-sans text-[11px] tracking-[0.18em] text-[#5A7A5A]/60"
         >
           {currentIndex + 1} / {total}
         </span>
@@ -118,7 +118,7 @@ export default function GaleriFoto({ gallery }: GaleriFotoProps) {
           onClick={handleNext}
           disabled={isLast}
           aria-label="Foto berikutnya"
-          className="flex h-8 w-8 items-center justify-center rounded-full border border-[#B59A6A]/40 text-[#B59A6A] transition-colors hover:bg-[#F5EDD9] disabled:cursor-not-allowed disabled:opacity-30"
+          className="flex h-8 w-8 items-center justify-center rounded-full border border-[#5A7A5A]/40 text-[#5A7A5A] transition-colors hover:bg-[#5A7A5A]/10 disabled:cursor-not-allowed disabled:opacity-30"
         >
           <svg
             aria-hidden="true"
@@ -135,7 +135,7 @@ export default function GaleriFoto({ gallery }: GaleriFotoProps) {
       </div>
 
       {/* Main caption */}
-      <p className="mt-5 text-center font-sans text-[11px] uppercase tracking-[0.14em] text-[#8A8580]">
+      <p className="mt-5 text-center font-sans text-[11px] uppercase tracking-[0.14em] text-[#5A7A5A]/60">
         {captionMain}
       </p>
     </section>

@@ -8,13 +8,13 @@ function MapPlaceholder({ venueName }: { venueName: string }) {
   return (
     <div
       data-testid="map-placeholder"
-      className="flex flex-col items-center justify-center gap-3 bg-[#EDF4ED] h-full w-full"
+      className="flex flex-col items-center justify-center gap-3 bg-[#5A7A5A]/10 h-full w-full"
     >
       <svg
         data-testid="location-pin-icon"
         aria-hidden="true"
         xmlns="http://www.w3.org/2000/svg"
-        className="h-8 w-8 text-[#8FAF8F]"
+        className="h-8 w-8 text-[#5A7A5A]"
         fill="none"
         viewBox="0 0 24 24"
         stroke="currentColor"
@@ -34,7 +34,7 @@ function MapPlaceholder({ venueName }: { venueName: string }) {
       <p className="font-serif text-sm italic text-[#5A7A5A]">
         {venueName}
       </p>
-      <p className="font-sans text-xs tracking-widest text-[#8A8580] uppercase">
+      <p className="font-sans text-xs tracking-widest text-[#5A7A5A]/50 uppercase">
         Peta akan ditampilkan di sini
       </p>
     </div>
@@ -54,26 +54,26 @@ export default function PetaLokasi({ location }: PetaLokasiProps) {
   return (
     <section
       id="peta-lokasi"
-      className="bg-[#FEFEFC] px-6 py-20"
+      className="bg-[#FAF6EF] px-6 py-20"
     >
       <div className="mb-10">
-        <span className="block font-sans text-[10px] uppercase tracking-[0.24em] text-[#B59A6A]">
+        <span className="block font-sans text-[10px] uppercase tracking-[0.24em] text-[#5A7A5A]">
           {eyebrow}
         </span>
-        <h2 className="mt-2 font-serif text-3xl font-normal text-[#2C2C2A]">
+        <h2 className="mt-2 font-serif text-3xl font-normal text-[#5A7A5A]">
           {title}
         </h2>
         <div
           data-testid="section-divider"
-          className="mt-4 h-px w-10 bg-[#B59A6A]"
+          className="mt-4 h-px w-10 bg-[#5A7A5A]"
         />
       </div>
 
       <div className="mb-6 space-y-1">
-        <p className="font-serif text-lg italic text-[#2C2C2A]">
+        <p className="font-serif text-lg italic text-[#5A7A5A]">
           {venueName}
         </p>
-        <p className="font-sans text-sm text-[#5A5855]">
+        <p className="font-sans text-sm text-[#5A7A5A]/70">
           {venueAddress}
         </p>
       </div>
@@ -81,7 +81,7 @@ export default function PetaLokasi({ location }: PetaLokasiProps) {
       <div
         role="region"
         aria-label="Peta lokasi venue"
-        className="relative overflow-hidden rounded-sm border border-[#8FAF8F]/30 h-64 w-full"
+        className="relative overflow-hidden rounded-sm border border-[#5A7A5A]/30 h-64 w-full"
       >
         {mapEmbedUrl ? (
           <iframe
@@ -99,12 +99,13 @@ export default function PetaLokasi({ location }: PetaLokasiProps) {
       </div>
 
       <div className="mt-5 flex justify-center">
-        <a>
+        <a
           href={googleMapsUrl}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Buka di Google Maps"
-          className="inline-flex items-center gap-2 border border-[#8FAF8F] px-6 py-2.5 font-sans text-[11px] uppercase tracking-[0.18em] text-[#5A7A5A] transition-colors hover:bg-[#EDF4ED] rounded-sm"
+          className="inline-flex items-center gap-2 border border-[#5A7A5A] px-6 py-2.5 font-sans text-[11px] uppercase tracking-[0.18em] text-[#5A7A5A] transition-colors hover:bg-[#5A7A5A]/10 rounded-sm"
+        >
           Buka di Google Maps
           <svg
             aria-hidden="true"

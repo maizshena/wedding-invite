@@ -12,9 +12,9 @@ function BatikAccent() {
       aria-hidden="true"
       viewBox="0 0 40 40"
       xmlns="http://www.w3.org/2000/svg"
-      className="absolute -bottom-2 -right-2 h-10 w-10 opacity-60"
+      className="absolute -bottom-2 -right-2 h-10 w-10 opacity-40"
     >
-      <g stroke="#8FAF8F" strokeWidth="0.8" fill="none">
+      <g stroke="#5A7A5A" strokeWidth="0.8" fill="none">
         <path d="M2,2 L18,2 L18,6 L6,6 L6,18 L2,18 Z" />
         <circle cx="10" cy="10" r="2.5" />
         <path d="M8,10 Q10,6 12,10 Q10,14 8,10Z" strokeWidth="0.6" />
@@ -30,19 +30,19 @@ export default function KisahKami({ story }: KisahKamiProps) {
   return (
     <section
       id="kisah-kami"
-      className="bg-[#FEFEFC] px-6 py-20"
+      className="bg-[#FAF6EF] px-6 py-20"
     >
       {/* Section header */}
       <div className="mb-10">
-        <span className="block font-sans text-[10px] uppercase tracking-[0.24em] text-[#B59A6A]">
+        <span className="block font-sans text-[10px] uppercase tracking-[0.24em] text-[#5A7A5A]">
           {eyebrow}
         </span>
-        <h2 className="mt-2 font-serif text-3xl font-normal text-[#2C2C2A]">
+        <h2 className="mt-2 font-serif text-3xl font-normal text-[#5A7A5A]">
           {title}
         </h2>
         <div
           data-testid="section-divider"
-          className="mt-4 h-px w-10 bg-[#B59A6A]"
+          className="mt-4 h-px w-10 bg-[#5A7A5A]"
         />
       </div>
 
@@ -58,7 +58,7 @@ export default function KisahKami({ story }: KisahKamiProps) {
           {/* Primary large photo */}
           <div
             data-testid="photo-primary"
-            className="relative h-56 w-full overflow-hidden rounded-sm bg-[#EDF4ED]"
+            className="relative h-56 w-full overflow-hidden rounded-sm bg-[#5A7A5A]/10"
           >
             <Image
               src={primaryPhoto.src}
@@ -75,7 +75,7 @@ export default function KisahKami({ story }: KisahKamiProps) {
               <div
                 key={photo.id}
                 data-testid={`photo-secondary-${index}`}
-                className="relative h-32 overflow-hidden rounded-sm bg-[#F5EDD9]"
+                className="relative h-32 overflow-hidden rounded-sm bg-[#5A7A5A]/10"
               >
                 <Image
                   src={photo.src}
@@ -95,14 +95,14 @@ export default function KisahKami({ story }: KisahKamiProps) {
               <p
                 key={index}
                 data-testid="accent-paragraph"
-                className="border-l-2 border-[#C8DCC8] pl-4 font-serif text-sm italic leading-relaxed text-[#5A7A5A]"
+                className="border-l-2 border-[#5A7A5A]/40 pl-4 font-serif text-sm italic leading-relaxed text-[#5A7A5A]"
               >
                 {text}
               </p>
             ) : (
               <p
                 key={index}
-                className="font-sans text-sm leading-loose text-[#5A5855]"
+                className="font-sans text-sm leading-loose text-[#5A7A5A]/80"
               >
                 {text}
               </p>
