@@ -1,0 +1,70 @@
+import type { AcaraEvent } from "@/types/wedding";
+
+interface AcaraCardProps {
+  event: AcaraEvent;
+}
+
+function BatikCorner({ position, cardId }: { position: string; cardId: string }) {
+  return (
+    <svg
+      data-testid={`batik-corner-${cardId}-${position}`}
+      aria-hidden="true"
+      viewBox="0 0 20 20"
+      xmlns="http://www.w3.org/2000/svg"
+      className={`absolute h-5 w-5 ${
+        position === "tl" ? "left-1.5 top-1.5" :
+        position === "tr" ? "right-1.5 top-1.5 -scale-x-100" :
+        position === "bl" ? "bottom-1.5 left-1.5 -scale-y-100" :
+        "bottom-1.5 right-1.5 scale-[-1]"
+      }`}
+    >
+      <g stroke="#B59A6A" strokeWidth="0.8" fill="none">
+        <path d="M2,2 L12,2 L12,5 L5,5 L5,12 L2,12 Z" />
+        <path d="M7,7 Q9,5 11,7 Q9,9 7,7Z" strokeWidth="0.6" />
+      </g>
+    </svg>
+  );
+}
+
+export default function AcaraCard({ event }: AcaraCardProps) {
+  const { id, label, type, date, time, venue, address } = event;
+
+  return (
+    <article
+      data-testid={`acara-card-${id}`}
+      className="relative border border-[#B59A6A]/25 bg-[#FEFEFC] p-6 rounded-sm"
+    >
+      <BatikCorner position="tl" cardId={id} />
+      <BatikCorner position="tr" cardId={id} />
+      <BatikCorner position="bl" cardId={id} />
+      <BatikCorner position="br" cardId={id} />
+
+      <span className="block font-sans text-[10px] uppercase tracking-[0.22em] text-[#B59A6A] mb-3">
+        {label}
+      </span>
+
+      <h3 className="font-serif text-xl font-normal text-[#2C2C2A] mb-4">
+        {type}
+      </h3>
+
+      <dl className="font-sans text-sm leading-loose text-[#5A5855] space-y-1">
+        <div>
+          <dt className="sr-only">Tanggal</dt>
+          <dd className="font-medium text-[#2C2C2A] text-[13px]">{date}</dd>
+        </div>
+        <div>
+          <dt className="sr-only">Waktu</dt>
+          <dd>{time}</dd>
+        </div>
+        <div>
+          <dt className="sr-only">Tempat</dt>
+          <dd>{venue}</dd>
+        </div>
+        <div>
+          <dt className="sr-only">Alamat</dt>
+          <dd>{address}</dd>
+        </div>
+      </dl>
+    </article>
+  );
+}
