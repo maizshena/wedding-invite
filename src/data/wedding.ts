@@ -10,7 +10,7 @@ export const weddingData: WeddingData = {
   events: [
     {
       id: "akad",
-      label: "Akad Nikah",
+      label: "Acara I",
       type: "Akad Nikah",
       date: "Sabtu, 24 Agustus 2025",
       time: "08.00 – 10.00 WIB",
@@ -19,7 +19,7 @@ export const weddingData: WeddingData = {
     },
     {
       id: "resepsi",
-      label: "Resepsi",
+      label: "Acara II",
       type: "Resepsi",
       date: "Sabtu, 24 Agustus 2025",
       time: "12.00 – 16.00 WIB",

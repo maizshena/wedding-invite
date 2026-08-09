@@ -3,6 +3,7 @@
 import { useState } from "react";
 import type { RsvpConfig } from "@/types/rsvp";
 import RsvpForm from "./RsvpForm";
+import BukuTamu from "./BukuTamu";
 
 interface KonfirmasiKehadiranProps {
   rsvp: RsvpConfig;
@@ -96,6 +97,11 @@ export default function KonfirmasiKehadiran({
             onSuccess={() => setSubmitted(true)}
           />
         )}
+      </div>
+
+      {/* Interactive Guestbook & Wishes List */}
+      <div className="mx-auto max-w-4xl">
+        <BukuTamu />
       </div>
     </section>
   );

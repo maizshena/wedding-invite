@@ -137,7 +137,7 @@ describe("PetaLokasi", () => {
   });
 
   it("location pin icon is hidden from screen readers", () => {
-    render(<PetaLokasi location={mockLocation} />);
+    render(<PetaLokasi location={mockLocationNoEmbed} />);
     expect(screen.getByTestId("location-pin-icon")).toHaveAttribute(
       "aria-hidden",
       "true"

@@ -20,7 +20,7 @@ export default function GaleriFoto({ gallery }: GaleriFotoProps) {
   function scrollToIndex(index: number) {
     if (!sliderRef.current) return;
     const cards = sliderRef.current.querySelectorAll("[data-testid^='polaroid-']");
-    cards[index]?.scrollIntoView({
+    cards[index]?.scrollIntoView?.({
       behavior: "smooth",
       block: "nearest",
       inline: "center",

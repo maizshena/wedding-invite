@@ -64,6 +64,7 @@ export default function KisahKami({ story }: KisahKamiProps) {
               src={primaryPhoto.src}
               alt={primaryPhoto.alt}
               fill
+              sizes="(max-width: 768px) 100vw, 50vw"
               className="object-cover"
             />
             <BatikAccent />
@@ -81,6 +82,7 @@ export default function KisahKami({ story }: KisahKamiProps) {
                   src={photo.src}
                   alt={photo.alt}
                   fill
+                  sizes="(max-width: 768px) 50vw, 25vw"
                   className="object-cover"
                 />
               </div>

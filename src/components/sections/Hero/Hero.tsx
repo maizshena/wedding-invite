@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { WeddingData } from "@/types/wedding";
 import BatikFrame from "./BatikFrame";
+import CountdownTimer from "./CountdownTimer";
 
 interface HeroSectionProps {
   data: WeddingData;
@@ -21,6 +22,7 @@ export default function HeroSection({ data }: HeroSectionProps) {
           src="/images/couple/hero.jpg"
           alt={`Foto prewedding ${brideName} dan ${groomName}`}
           fill
+          sizes="100vw"
           className="object-cover object-center"
           priority
         />
@@ -52,6 +54,7 @@ export default function HeroSection({ data }: HeroSectionProps) {
               src="/images/couple/hero.jpg"
               alt={`Foto prewedding ${brideName} dan ${groomName}`}
               fill
+              sizes="220px"
               className="object-cover object-top"
               priority
             />
@@ -78,18 +81,25 @@ export default function HeroSection({ data }: HeroSectionProps) {
         </div>
 
         {/* Wedding date */}
-        <p className="mb-12 font-sans text-[11px] uppercase tracking-[0.22em] text-[#5A7A5A]/70">
+        <p className="mb-4 font-sans text-[11px] uppercase tracking-[0.22em] text-[#5A7A5A]/70">
           {weddingDate}
         </p>
+
+        {/* Live Countdown Timer */}
+        <CountdownTimer targetDateStr="2025-08-24T08:00:00" />
 
         {/* Scroll CTA */}
         <Link
           href="#kisah-kami"
           aria-label="Gulir ke bawah"
-          role="button"
-          className="flex h-8 w-8 items-center justify-center rounded-full border border-[#5A7A5A]/40 text-[#5A7A5A] transition-colors hover:border-[#5A7A5A] hover:bg-[#5A7A5A]/10"
         >
-          <span aria-hidden="true">↓</span>
+          <button
+            type="button"
+            aria-label="Gulir ke bawah"
+            className="flex h-8 w-8 items-center justify-center rounded-full border border-[#5A7A5A]/40 text-[#5A7A5A] transition-colors hover:border-[#5A7A5A] hover:bg-[#5A7A5A]/10 cursor-pointer"
+          >
+            <span aria-hidden="true">↓</span>
+          </button>
         </Link>
       </div>
     </section>

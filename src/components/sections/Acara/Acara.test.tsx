@@ -1,5 +1,5 @@
 import { render, screen } from "@testing-library/react";
-import DetailAcara from "./DetailAcara";
+import DetailAcara from "./Acara";
 import { weddingData } from "@/data/wedding";
 
 describe("DetailAcara", () => {

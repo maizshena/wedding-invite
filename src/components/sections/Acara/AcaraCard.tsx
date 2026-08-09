@@ -65,6 +65,33 @@ export default function AcaraCard({ event }: AcaraCardProps) {
           <dd>{address}</dd>
         </div>
       </dl>
+
+      <a
+        href={`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(
+          `Pernikahan Ratih & Satrio - ${type}`
+        )}&dates=20250824T010000Z/20250824T090000Z&details=${encodeURIComponent(
+          `${type} Pernikahan Ratih & Satrio di ${venue}`
+        )}&location=${encodeURIComponent(address)}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="mt-5 inline-flex items-center gap-2 rounded border border-[#5A7A5A]/40 bg-[#5A7A5A]/10 px-4 py-2 font-sans text-xs font-medium text-[#5A7A5A] transition-colors hover:bg-[#5A7A5A] hover:text-[#FAF6EF]"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          className="h-4 w-4"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          strokeWidth={1.75}
+        >
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+          />
+        </svg>
+        <span>Simpan ke Kalender</span>
+      </a>
     </article>
   );
 }

@@ -28,7 +28,7 @@ export default function PolaroidCard({
       data-testid={`polaroid-${index + 1}`}
       className={`
         relative flex-shrink-0 w-40 border border-[#5A7A5A]/20
-        bg-[#FAF6EF] p-2.5 pb-8 shadow-sm transition-transform duration-300
+        ${isEven ? "bg-[#F5EDD9]" : "bg-[#FAF6EF]"} p-2.5 pb-8 shadow-sm transition-transform duration-300
         ${rotation}
         ${isActive ? "scale-105 shadow-md" : "scale-100"}
       `}
